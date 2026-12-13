@@ -1,0 +1,9 @@
+backend/.env
+backend/.venv/
+backend/venv/
+backend/nexusos.db*
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+**/__pycache__/
+*.py[cod]
